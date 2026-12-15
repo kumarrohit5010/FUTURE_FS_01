@@ -1,0 +1,1 @@
+#for git go inside frontend folder and then git add .
