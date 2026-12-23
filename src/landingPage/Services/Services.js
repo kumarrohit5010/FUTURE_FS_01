@@ -2,210 +2,82 @@ import React from "react";
 import { Link } from "react-router-dom";
 
 function Services() {
+  const services = [
+    {
+      icon: "🧑🏽‍💻",
+      title: "Full Stack Web Development",
+      text: "Build complete web applications using MongoDB, Express.js, React.js, and Node.js with scalable architecture and modern UI.",
+    },
+    {
+      icon: "fa-solid fa-code",
+      title: "Frontend Development",
+      text: "Create responsive and interactive user interfaces using React.js, Bootstrap, Tailwind CSS, HTML, CSS, and JavaScript.",
+    },
+    {
+      icon: "⚙️",
+      title: "Backend & API Development",
+      text: "Develop secure RESTful APIs, authentication systems, and server-side logic using Node.js and Express.js.",
+    },
+    {
+      icon: "🗄️",
+      title: "Database Design & Management",
+      text: "Design and manage MongoDB databases with optimized schemas, indexing, and efficient data handling.",
+    },
+    {
+      icon: "🔒",
+      title: "Authentication & Security",
+      text: "Implement JWT authentication, role-based access control, password encryption, and secure user management.",
+    },
+    {
+      icon: "🛒",
+      title: "E-Commerce Development",
+      text: "Build online stores with product management, shopping carts, payment integration, and order tracking.",
+    },
+    {
+      icon: "👤",
+      title: "Dashboard & Admin Panels",
+      text: "Create powerful admin dashboards with analytics, charts, user management, and data visualization.",
+    },
+    {
+      icon: "☁️",
+      title: "Deployment & Maintenance",
+      text: "Deploy applications on cloud platforms and provide ongoing updates, optimization, and bug fixes.",
+    },
+    {
+      icon: "🚀",
+      title: "Performance Optimization",
+      text: "Optimize web applications for faster loading, better user experience, SEO improvement, and scalable performance.",
+    },
+  ];
+
   return (
-    <>
-      <div className="container servicemargin">
-        <div className="row mt-5 my-5 g-4 ">
-          <h1 className="serviceHeading">
-            My <span>Services</span>
-          </h1>
-          <div className="col-12 col-md-6 col-lg-4 mt-4 ">
-            <div className="card box">
+    <section className="container servicemargin" aria-labelledby="services-title">
+      <h1 id="services-title" className="serviceHeading section-heading">
+        My <span>Services</span>
+      </h1>
+      <p className="section-intro">Solutions designed to turn ideas into polished, reliable digital products.</p>
+      <div className="row g-4 service-grid">
+        {services.map((service, index) => (
+          <div className="col-12 col-md-6 col-lg-4" key={service.title}>
+            <article className="card box service-card">
               <div className="card-body">
-                <div className="iconsServ mt-3 mb-3">
-                  <Link to="#" style={{ fontSize: "45px" }}>
-                    🧑🏽‍💻
-                  </Link>
+                <div className="iconsServ">
+                  <span className="service-icon" aria-hidden="true">
+                    {service.icon.startsWith("fa-") ? <i className={service.icon}></i> : service.icon}
+                  </span>
                 </div>
-                <h5 className="card-title">Full Stack Web Development</h5>
-                <p className="card-text ">
-                  Build complete web applications using MongoDB, Express.js,
-                  React.js, and Node.js with scalable architecture and modern
-                  UI.
-                </p>
-                <a
-                  href="https://www.geeksforgeeks.org/blogs/what-is-full-stack-development/"
-                  className="btn btn-primary btncsServ"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  learn More
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div className="col-12 col-md-6 col-lg-4 mt-4">
-            <div className="card box">
-              <div className="card-body">
-                <div className="iconsServ mt-3 mb-3">
-                  <Link to="#" style={{ fontSize: "45px" }}>
-                    <i className="fa-solid fa-code"></i>
-                  </Link>
-                </div>
-                <h5 className="card-title">Frontend Development</h5>
-                <p className="card-text">
-                  Create responsive and interactive user interfaces using
-                  React.js, Bootstrap, Tailwind CSS, HTML, CSS, and JavaScript
-                </p>
-                <a
-                  href="https://www.geeksforgeeks.org/blogs/front-end-development/"
-                  className="btn btn-primary btncsServ"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Learn More
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div className="col-12 col-md-6 col-lg-4 mt-4">
-            <div className="card box">
-              <div className="card-body">
-                <div className="iconsServ mt-3 mb-3">
-                  <Link to="#" style={{ fontSize: "45px" }}>
-                    ⚙️
-                  </Link>
-                </div>
-                <h5 className="card-title">Backend & API Development</h5>
-                <p className="card-text">
-                  Develop secure RESTful APIs, authentication systems, and
-                  server-side logic using Node.js and Express.js.
-                </p>
-                <Link to="#" className="btn btn-primary btncsServ">
-                  Learn More
+                <span className="service-number">0{index + 1}</span>
+                <h5 className="card-title">{service.title}</h5>
+                <p className="card-text">{service.text}</p>
+                <Link to="/contact" className="btncsServ">
+                  Discuss Project <span aria-hidden="true">↗</span>
                 </Link>
               </div>
-            </div>
+            </article>
           </div>
-        </div>
-
-        <div className="row g-4 ">
-          <div className="col-12 col-md-6 col-lg-4 ">
-            <div className="card box ">
-              <div className="card-body">
-                <div className="iconsServ mt-3 mb-3">
-                  <Link to="#" style={{ fontSize: "45px" }}>
-                    🗄️
-                  </Link>
-                </div>
-                <h5 className="card-title">Database Design & Management</h5>
-                <p className="card-text">
-                  Design and manage MongoDB databases with optimized schemas,
-                  indexing, and efficient data handling.
-                </p>
-                <Link to="#" className="btn btn-primary btncsServ">
-                  Learn More
-                </Link>
-              </div>
-            </div>
-          </div>
-
-          <div className="col-12 col-md-6 col-lg-4 mb-5">
-            <div className="card box ">
-              <div className="card-body">
-                <div className="iconsServ mt-3 mb-3">
-                  <Link to="#" style={{ fontSize: "45px" }}>
-                    🔒
-                  </Link>
-                </div>
-                <h5 className="card-title">Authentication & Security</h5>
-                <p className="card-text">
-                  Implement JWT authentication, role-based access control,
-                  password encryption, and secure user management.
-                </p>
-                <Link to="#" className="btn btn-primary btncsServ">
-                  Learn More
-                </Link>
-              </div>
-            </div>
-          </div>
-
-          <div className="col-12 col-md-6 col-lg-4">
-            <div className="card box">
-              <div className="card-body">
-                <div className="iconsServ mt-3 mb-3">
-                  <Link to="#" style={{ fontSize: "45px" }}>
-                    🛒
-                  </Link>
-                </div>
-                <h5 className="card-title">E-Commerce Development</h5>
-                <p className="card-text">
-                  Build online stores with product management, shopping carts,
-                  payment integration, and order tracking.
-                </p>
-                <Link to="#" className="btn btn-primary btncsServ">
-                  Learn More
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div className="row g-4 ">
-          <div className="col-12 col-md-6 col-lg-4 ">
-            <div className="card box ">
-              <div className="card-body">
-                <div className="iconsServ mt-3 mb-3">
-                  <Link to="#" style={{ fontSize: "45px" }}>
-                    👤
-                  </Link>
-                </div>
-                <h5 className="card-title">Dashboard & Admin Panels</h5>
-                <p className="card-text">
-                  Create powerful admin dashboards with analytics, charts, user
-                  management, and data visualization.
-                </p>
-                <Link to="#" className="btn btn-primary btncsServ">
-                  Learn More
-                </Link>
-              </div>
-            </div>
-          </div>
-
-          <div className="col-12 col-md-6 col-lg-4 mb-5">
-            <div className="card box">
-              <div className="card-body">
-                <div className="iconsServ mt-3 mb-3">
-                  <Link to="#" style={{ fontSize: "45px" }}>
-                    ☁️
-                  </Link>
-                </div>
-                <h5 className="card-title">Deployment & Maintenance</h5>
-                <p className="card-text">
-                  Deploy applications on cloud platforms and provide ongoing
-                  updates, optimization, and bug fixes.
-                </p>
-                <Link to="#" className="btn btn-primary btncsServ">
-                  Learn More
-                </Link>
-              </div>
-            </div>
-          </div>
-
-          <div className="col-12 col-md-6 col-lg-4">
-            <div className="card box">
-              <div className="card-body">
-                <div className="iconsServ mt-3 mb-3">
-                  <Link to="#" style={{ fontSize: "45px" }}>
-                    🚀
-                  </Link>
-                </div>
-                <h5 className="card-title">Performance Optimization</h5>
-                <p className="card-text">
-                  Optimize web applications for faster loading, better user
-                  experience, SEO improvement, and scalable performance.
-                </p>
-                <Link to="#" className="btn btn-primary btncsServ">
-                  Learn More
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
+        ))}
       </div>
-    </>
+    </section>
   );
 }
 

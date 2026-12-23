@@ -6,244 +6,96 @@ import Button from "@mui/material/Button";
 import Typography from "@mui/material/Typography";
 
 export default function ImgMediaCard() {
-  return (
-    <>
-      <div className="container mt-5">
-        <div className="row g-4">
-          <h1 className="serviceHeading mb-5 mt-5">
-            My <span>Projects</span>
-          </h1>
-          <div className="col-12 col-md-6 col-lg-4 projBox">
-            <Card sx={{ width: "100%", maxWidth: 425 }}>
-              <CardMedia
-                component="img"
-                alt="contactForm"
-                height="240"
-                sx={{
-                    objectFit: "contain",
-                  }}
-                image="../images/contactForm.png"
-              />
-              <div className="cardback">
-                <CardContent>
-                  <Typography gutterBottom variant="h5" component="div">
-                    Project Inquiry Form
-                  </Typography>
-                  <Typography variant="body2" className="textProj">
-                    A modern and responsive contact form designed to provide
-                    seamless communication between users and website owners. It
-                    features real-time input validation, user-friendly design,
-                    and secure message submission for an enhanced user
-                    experience.
-                  </Typography>
-                </CardContent>
-                <CardActions>
-                  <Button
-                    size="small"
-                    class="projBtn"
-                    onClick={() =>
-                      window.open("https://contact-form-tau-sandy.vercel.app/", "_blank")
-                    }
-                  >
-                    View Project
-                  </Button>
-                  <Button
-                    size="small"
-                    class="projBtn"
-                    onClick={() =>
-                      window.open("https://github.com/kumarrohit5010/Contact_form", "_blank")
-                    }
-                  >
-                    Source Code
-                  </Button>
-                </CardActions>
-              </div>
-            </Card>
-          </div>
-          <div className="col-12 col-md-6 col-lg-4 projBox">
-            <Card sx={{ width: "100%", maxWidth: 425 }}>
-              <CardMedia
-                component="img"
-                alt="Frontend Signup Form"
-                height="240"
-                image="../images/Signup.png"
-              />
-              <div className="cardback">
-                <CardContent>
-                  <Typography gutterBottom variant="h5" component="div">
-                    Frontend Signup Form
-                  </Typography>
-                  <Typography variant="body2" className="textProj">
-                    A modern and responsive signup form designed to provide a
-                    seamless user registration experience. It features real-time
-                    input validation, intuitive form fields, and a clean user
-                    interface to ensure smooth and efficient account creation
-                    across all devices.
-                  </Typography>
-                </CardContent>
-                <CardActions>
-                  <Button
-                    size="small"
-                    class="projBtn"
-                    onClick={() =>
-                      window.open("https://sign-up-login-page-rosy.vercel.app/", "_blank")
-                    }
-                  >
-                    View Project
-                  </Button>
-                  <Button
-                    size="small"
-                    class="projBtn"
-                    onClick={() =>
-                      window.open("https://github.com/kumarrohit5010/SignUp_LoginPage", "_blank")
-                    }
-                  >
-                    Source Code
-                  </Button>
-                </CardActions>
-              </div>
-            </Card>
-          </div>
+  const projects = [
+    {
+      title: "Project Inquiry Form",
+      image: "../images/contactForm.png",
+      alt: "Project inquiry form",
+      description: "A modern, responsive contact experience with real-time validation and secure message submission.",
+      demo: "https://contact-form-tau-sandy.vercel.app/",
+      code: "https://github.com/kumarrohit5010/Contact_form",
+    },
+    {
+      title: "Frontend Signup Form",
+      image: "../images/Signup.png",
+      alt: "Frontend signup form",
+      description: "A polished registration interface with intuitive fields, responsive layouts, and smooth validation.",
+      demo: "https://sign-up-login-page-rosy.vercel.app/",
+      code: "https://github.com/kumarrohit5010/SignUp_LoginPage",
+    },
+    {
+      title: "ToDo App",
+      image: "../images/todo.png",
+      alt: "Todo application",
+      description: "A focused productivity app for creating, editing, deleting, and tracking daily tasks.",
+      demo: "https://todo-app-theta-ivory-31.vercel.app/",
+      code: "https://github.com/kumarrohit5010/Todo_App",
+    },
+    {
+      title: "Weather Application",
+      image: "../images/weatherapp.png",
+      alt: "Weather application",
+      description: "Real-time weather updates for worldwide locations, including temperature, humidity, and wind.",
+      demo: "https://weather-application-ochre-delta.vercel.app/",
+      code: "https://github.com/kumarrohit5010/WeatherApplication",
+    },
+    {
+      title: "Lottery Game",
+      image: "../images/lottery.png",
+      alt: "Lottery game",
+      description: "An interactive number game with random results and lively state management.",
+      demo: "https://lottery-game-navy-xi.vercel.app/",
+      code: "https://github.com/kumarrohit5010/Lottery_Game",
+    },
+    {
+      title: "WanderLust",
+      image: "../images/wanderLust.png",
+      alt: "WanderLust property rental platform",
+      description: "An Airbnb-inspired rental platform for exploring properties, viewing details, and managing stays.",
+      demo: "https://wanderlust-kaf7.onrender.com",
+      code: "https://github.com/kumarrohit5010/WanderLust",
+    },
+  ];
 
-          <div className="col-12 col-md-6 col-lg-4 projBox">
-            <Card sx={{ width: "100%", maxWidth: 425 }}>
-              <CardMedia
-                component="img"
-                alt="toDoApp"
-                height="240"
-                image="../images/todo.png"
-              />
-              <div className="cardback">
-                <CardContent>
-                  <Typography gutterBottom variant="h5" component="div">
-                    ToDo App
-                  </Typography>
-                  <Typography variant="body2" className="textProj">
-                    A modern and responsive Todo App that helps users organize
-                    and manage daily tasks efficiently. It features task
-                    creation, editing, deletion, and status tracking through a
-                    clean and intuitive interface. The application is designed
-                    to enhance productivity.
-                  </Typography>
-                </CardContent>
-                <CardActions>
-                  <Button
-                    size="small"
-                    class="projBtn"
-                    onClick={() =>
-                      window.open("https://todo-app-theta-ivory-31.vercel.app/", "_blank")
-                    }
-                  >
-                    View Project
-                  </Button>
-                  <Button
-                    size="small"
-                    class="projBtn"
-                    onClick={() =>
-                      window.open("https://github.com/kumarrohit5010/Todo_App", "_blank")
-                    }
-                  >
-                    Source Code
-                  </Button>
-                </CardActions>
-              </div>
-            </Card>
-          </div>
-        </div>
-        <div className="row mt-5 mb-5 g-4">
-          <div className="col-12 col-md-6 col-lg-4 projBox">
-            <Card sx={{ width: "100%", maxWidth: 425 }}>
-              <CardMedia
-                component="img"
-                alt="weatherapp"
-                height="240"
-                sx={{
-                  objectFit: "contain",
-                }}
-                image="../images/weatherapp.png"
-              />
-              <div className="cardback">
-                <CardContent>
-                  <Typography gutterBottom variant="h5" component="div">
-                    Weather Application
-                  </Typography>
-                  <Typography variant="body2" className="textProj">
-                    A modern and responsive Weather App that provides real-time
-                    weather updates and forecasts for locations worldwide. It
-                    features current temperature, weather conditions, humidity,
-                    wind speed, and an intuitive user interface for a seamless
-                    experience. The application helps users stay informed about
-                    changing weather conditions.
-                  </Typography>
-                </CardContent>
-                <CardActions>
-                  <Button
-                    size="small"
-                    class="projBtn"
-                    onClick={() =>
-                      window.open("https://weather-application-ochre-delta.vercel.app/", "_blank")
-                    }
-                  >
-                    View Project
-                  </Button>
-                  <Button
-                    size="small"
-                    class="projBtn"
-                    onClick={() =>
-                      window.open("https://github.com/kumarrohit5010/WeatherApplication", "_blank")
-                    }
-                  >
-                    Source Code
-                  </Button>
-                </CardActions>
-              </div>
-            </Card>
-          </div>
-          <div className="col-12 col-md-6 col-lg-4 projBox">
-            <Card sx={{ width: "100%", maxWidth: 425 }}>
-              <div>
+  return (
+    <section className="container project-section" aria-labelledby="projects-title">
+      <h1 id="projects-title" className="serviceHeading section-heading">
+        My <span>Projects</span>
+      </h1>
+      <p className="section-intro">A selection of applications focused on clean design and useful experiences.</p>
+      <div className="row g-4 project-grid">
+        {projects.map((project, index) => (
+          <div className="col-12 col-md-6 col-lg-4" key={project.title}>
+            <Card className="project-card" elevation={0}>
+              <div className="project-image-wrap">
+                <span className="project-index">0{index + 1}</span>
                 <CardMedia
-                  className="boxheight"
                   component="img"
-                  alt="lottery"
+                  className="project-image"
                   height="240"
-                  image="../images/lottery.png"
-                  sx={{
-                    objectFit: "fill",
-                  }}
+                  image={project.image}
+                  alt={project.alt}
                 />
               </div>
-
-              <div className="cardback">
-                <CardContent>
-                  <Typography gutterBottom variant="h5" component="div">
-                    Lottery Game
+              <div className="cardback project-card-content">
+                <CardContent sx={{ p: 0 }}>
+                  <Typography gutterBottom component="h2" className="project-title">
+                    {project.title}
                   </Typography>
-                  <Typography variant="body2" className="textProj">
-                    A modern and interactive Lottery Game application that
-                    provides users with an engaging and fun experience. It
-                    features random number generation, dynamic results display,
-                    and a simple user-friendly interface. The game is designed
-                    to deliver an entertaining experience while demonstrating
-                    core frontend logic and state management.
+                  <Typography component="p" className="textProj">
+                    {project.description}
                   </Typography>
                 </CardContent>
-                <CardActions>
+                <CardActions className="project-actions" disableSpacing>
                   <Button
-                    size="small"
-                    class="projBtn"
-                    onClick={() =>
-                      window.open("https://lottery-game-navy-xi.vercel.app/", "_blank")
-                    }
+                    className="projBtn"
+                    onClick={() => window.open(project.demo, "_blank", "noopener,noreferrer")}
                   >
-                    View Project
+                    View Project <span aria-hidden="true">↗</span>
                   </Button>
                   <Button
-                    size="small"
-                    class="projBtn"
-                    onClick={() =>
-                      window.open("https://github.com/kumarrohit5010/Lottery_Game", "_blank")
-                    }
+                    className="projBtn projBtn-secondary"
+                    onClick={() => window.open(project.code, "_blank", "noopener,noreferrer")}
                   >
                     Source Code
                   </Button>
@@ -251,57 +103,8 @@ export default function ImgMediaCard() {
               </div>
             </Card>
           </div>
-
-          <div className="col-12 col-md-6 col-lg-4 projBox">
-            <Card sx={{ width: "100%", maxWidth: 425 }}>
-              <CardMedia
-                component="img"
-                alt="wanderLust"
-                height="240"
-                image="../images/wanderLust.png"
-                sx={{
-                  objectFit: "fill",
-                }}
-              />
-              <div className="cardback">
-                <CardContent>
-                  <Typography gutterBottom variant="h5" component="div">
-                    WanderLust-AirBnb Your Home
-                  </Typography>
-                  <Typography variant="body2" className="textProj">
-                    A modern property rental platform inspired by Airbnb that
-                    allows users to explore, list, and book accommodations with
-                    ease. It features a clean and responsive interface with
-                    property listings, detailed views, and seamless navigation.
-                    The application focuses on delivering a smooth user
-                    experience for discovering and managing short-term stays.
-                  </Typography>
-                </CardContent>
-                <CardActions>
-                  <Button
-                    size="small"
-                    class="projBtn"
-                    onClick={() =>
-                      window.open("https://wanderlust-kaf7.onrender.com", "_blank")
-                    }
-                  >
-                    View Project
-                  </Button>
-                  <Button
-                    size="small"
-                    class="projBtn"
-                    onClick={() =>
-                      window.open("https://github.com/kumarrohit5010/WanderLust", "_blank")
-                    }
-                  >
-                    Source Code
-                  </Button>
-                </CardActions>
-              </div>
-            </Card>
-          </div>
-        </div>
+        ))}
       </div>
-    </>
+    </section>
   );
 }
