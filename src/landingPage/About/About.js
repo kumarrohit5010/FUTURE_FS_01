@@ -11,7 +11,7 @@ function About() {
         </div>
         <div className="col-12 col-lg-8 order-1 order-lg-2 about aboutmargintop">
           <h2 className="about-heading">
-            About <span style={{color:"#0ef"}}>Me</span>
+            About <span>Me</span>
           </h2>
           <h4 className="typing-text">MERN Stack Developer</h4>
           <p className="mt-3">

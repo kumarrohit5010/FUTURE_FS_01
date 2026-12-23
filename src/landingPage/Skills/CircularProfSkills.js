@@ -22,7 +22,7 @@ function CircularProfSkillsWithLabel({ name, icon, value }) {
           aria-labelledby={progressId}
           size={70}
           thickness={2}
-          sx={{ color: '#0ef' }}
+          sx={{ color: 'var(--accent)' }}
         />
         <Box
           sx={{
@@ -37,13 +37,13 @@ function CircularProfSkillsWithLabel({ name, icon, value }) {
             justifyContent: 'center',
           }}
         >
-          <i className={icon} style={{ color: '#0ef', fontSize: '1.1rem' }} aria-hidden="true" />
-          <Typography variant="caption" component="div" sx={{ color: '#fff', fontWeight: 700 }}>
+          <i className={icon} style={{ color: 'var(--accent)', fontSize: '1.1rem' }} aria-hidden="true" />
+          <Typography variant="caption" component="div" sx={{ color: 'var(--text)', fontWeight: 700 }}>
             {`${value}%`}
           </Typography>
         </Box>
       </Box>
-      <Typography id={progressId} variant="body1" sx={{ color: '#fff', fontWeight: 700 }}>
+      <Typography id={progressId} variant="body1" sx={{ color: 'var(--text)', fontWeight: 700 }}>
         {name}
       </Typography>
     </Box>
@@ -86,13 +86,13 @@ export default function CircularProfSkillsSection({ skills = defaultSkills, titl
       sx={{
         p: 4,
         borderRadius: 4,
-        backgroundColor: 'rgba(255, 255, 255, 0.06)'
+        backgroundColor: 'var(--card-bg)'
         ,
-        border: '1px solid rgba(0, 238, 255, 0.18)',
-        boxShadow: '0 0 30px rgba(0, 238, 255, 0.08)',
+        border: '1px solid var(--border)',
+        boxShadow: '0 0 30px var(--accent-shadow)',
       }}
     >
-      <h3 className="mt-0 mb-4" style={{ color: 'white' }}>
+      <h3 className="mt-0 mb-4" style={{ color: 'var(--text)' }}>
         {title}
       </h3>
       <div className="row g-4 justify-content-center">

@@ -21,11 +21,11 @@ function SkillProgress({ name, icon, value }) {
   return (
     <Box sx={{ mb: 3 }}>
       <Box sx={{ display: 'flex', justifyContent: 'space-between', mb: 1 }}>
-        <Typography id={progressId} variant="body1" sx={{ color: '#fff', fontWeight: 600 }}>
-          <i className={icon} style={{ color: '#0ef', marginRight: '10px' }} aria-hidden="true" />
+        <Typography id={progressId} variant="body1" sx={{ color: 'var(--text)', fontWeight: 600 }}>
+          <i className={icon} style={{ color: 'var(--accent)', marginRight: '10px' }} aria-hidden="true" />
           {name}
         </Typography>
-        <Typography variant="body2" sx={{ color: '#0ef', fontWeight: 700 }}>
+        <Typography variant="body2" sx={{ color: 'var(--accent)', fontWeight: 700 }}>
           {value}%
         </Typography>
       </Box>
@@ -36,10 +36,10 @@ function SkillProgress({ name, icon, value }) {
         sx={{
           height: 4,
           borderRadius: 999,
-          backgroundColor: 'rgba(255, 255, 255, 0.12)',
+          backgroundColor: 'var(--progress-track)',
           '& .MuiLinearProgress-bar': {
             borderRadius: 999,
-            background: 'linear-gradient(90deg, #0ef 0%, #4dd0ff 100%)',
+            background: 'linear-gradient(90deg, var(--accent) 0%, var(--accent-dark) 100%)',
           
           },
         }}
@@ -84,12 +84,12 @@ export default function LinearProgressSection({ skills = defaultSkills, title = 
       sx={{
         p: 5,
         borderRadius: 4,
-        backgroundColor: 'rgba(255, 255, 255, 0.06)',
-        border: '1px solid rgba(0, 238, 255, 0.18)',
-        boxShadow: '0 0 30px rgba(0, 238, 255, 0.08)',
+        backgroundColor: 'var(--card-bg)',
+        border: '1px solid var(--border)',
+        boxShadow: '0 0 30px var(--accent-shadow)',
       }}
     >
-      <h3 className="mt-0 mb-4" style={{ color: 'white' }}>
+      <h3 className="mt-0 mb-4" style={{ color: 'var(--text)' }}>
         {title}
       </h3>
       {skills.map((skill, index) => (

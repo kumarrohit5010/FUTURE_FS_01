@@ -56,6 +56,14 @@ export default function ImgMediaCard() {
       code: "https://github.com/kumarrohit5010/WanderLust",
     },
     {
+      title: "Stock Trading Platform",
+      image: "../images/zerodha1.png",
+      alt: "Stock Trading Dashboard Interface",
+      description: "A full-stack stock trading platform that enables users to explore stocks, monitor market performance, manage portfolios, and track investments through an interactive dashboard., detailed accommodation views, user authentication, booking management, and a seamless browsing experience.",
+      demo: "https://stockmarket-ry.vercel.app/",
+      code: "https://github.com/kumarrohit5010/Stock-Trading-Platform",
+    },
+    {
       title: "LeadFlow-Customer Relationship Management(CRM)",
       image: "../images/leadflowcrmdashboard.png",
       alt: "Lead Management CRM Dashboard",
@@ -89,7 +97,7 @@ export default function ImgMediaCard() {
                 <CardMedia
                   component="img"
                   className="project-image"
-                  height="240"
+                  height="450"
                   image={project.image}
                   alt={project.alt}
                 />
