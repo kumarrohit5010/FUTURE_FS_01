@@ -9,9 +9,7 @@ Web3Forms-powered contact form.
 
 ## Preview
 
-<p align="center">
-  <img src="public/images/my.jpeg" alt="Rohit Kumar Yadav portfolio hero" width="280">
-</p>
+[View the live portfolio](https://sadhanrohit.vercel.app/home)
 
 ## Features
 
